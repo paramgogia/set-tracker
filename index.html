@@ -18,12 +18,13 @@
 <body>
 <main id="view"></main>
 <nav aria-label="Main">
-  <button data-tab="today">Today</button>
-  <button data-tab="weight">Weight</button>
-  <button data-tab="history">History</button>
-  <button data-tab="exercises">Exercises</button>
+  <button data-tab="today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6v12M17 6v12M3.5 9v6M20.5 9v6M7 12h10"/></svg>Workout</button>
+  <button data-tab="exercises"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg>Exercises</button>
+  <button data-tab="weight"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14a1 1 0 011 1v14a1 1 0 01-1 1H5a1 1 0 01-1-1V5a1 1 0 011-1zM8 11a4 4 0 018 0zM12 11l1.2-2"/></svg>Weight</button>
+  <button data-tab="history"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1zM4 10h16M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>History</button>
 </nav>
 <dialog id="sheet"></dialog>
+<dialog id="ask"></dialog>
 <div id="toast" role="status"></div>
 <script type="module" src="app.js"></script>
 </body>
